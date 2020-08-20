@@ -1,0 +1,3 @@
+Welcome to the APACGAMONDE-Bank-ShareHoldings wiki!
+APACGAMONDE BANK Shares: 13,500£/Unit by 1000
+Amadou Cire MBENGUE: APACGAMONDE CHAIRMAN, OWNER & FOUNDER
